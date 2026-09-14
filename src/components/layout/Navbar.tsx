@@ -19,6 +19,12 @@ const Linkedin = (props: React.SVGProps<SVGSVGElement>) => (
   </svg>
 );
 
+const Medium = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="none" {...props}>
+    <path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42c1.87 0 3.38 2.88 3.38 6.42M24 12c0 3.11-.53 5.62-1.18 5.62-.66 0-1.19-2.51-1.19-5.62s.53-5.62 1.19-5.62C23.47 6.38 24 8.89 24 12z"/>
+  </svg>
+);
+
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -66,6 +72,9 @@ export function Navbar() {
                 <a href={socialLinks.linkedin} target="_blank" rel="noopener noreferrer" className="px-5 h-full flex items-center text-ink hover:bg-black/[0.03] transition-colors border-l border-border group">
                   <Linkedin className="group-hover:text-accent transition-colors" />
                 </a>
+                <a href={socialLinks.medium} target="_blank" rel="noopener noreferrer" className="px-5 h-full flex items-center text-ink hover:bg-black/[0.03] transition-colors border-l border-border group">
+                  <Medium className="group-hover:text-accent transition-colors" />
+                </a>
               </div>
             </nav>
 
@@ -109,6 +118,9 @@ export function Navbar() {
                 </a>
                 <a href={socialLinks.linkedin} target="_blank" rel="noopener noreferrer" className="flex-1 py-5 flex items-center justify-center text-ink hover:bg-black/[0.03] hover:text-accent transition-colors">
                   <Linkedin />
+                </a>
+                <a href={socialLinks.medium} target="_blank" rel="noopener noreferrer" className="flex-1 py-5 flex items-center justify-center text-ink hover:bg-black/[0.03] hover:text-accent transition-colors">
+                  <Medium />
                 </a>
               </div>
             </nav>

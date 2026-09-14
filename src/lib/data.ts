@@ -10,6 +10,7 @@ export const navLinks = [
 export const socialLinks = {
   github: "https://github.com/imfarhan0105-bits",
   linkedin: "https://www.linkedin.com/in/imfarhan0105/",
+  medium: "https://medium.com/@imfarhan0105",
 };
 
 export const personalData = {

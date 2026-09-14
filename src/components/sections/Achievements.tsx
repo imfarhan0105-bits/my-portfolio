@@ -23,7 +23,7 @@ const achievements = [
   {
     id: "03",
     title: "Elite Competitive Standing",
-    subtitle: "STATE-LEVEL QUALIFIER",
+    subtitle: "CLEARED INDIA'S MOST DIFFICULT TECHNICAL FILTERS",
     description: "Successfully navigated India’s most rigorous technical filters, including JEE Mains, JEE Advanced, ComedK, IAT and NTSE Stage 1, demonstrating top-tier analytical depth and persistence.",
     category: "ACADEMIC"
   },
