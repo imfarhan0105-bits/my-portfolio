@@ -145,18 +145,16 @@ export function Hero() {
                 
                 {/* Editorial Portrait Container */}
                 <motion.div 
-                  className="w-full relative border border-ink overflow-hidden bg-black/[0.02] flex-1"
+                  className="w-full min-h-[420px] sm:min-h-[480px] lg:min-h-[460px] relative border border-ink overflow-hidden bg-black/[0.02] flex-1"
                   whileHover={{ y: -2 }}
                   transition={{ duration: 0.4, ease: "easeOut" }}
                 >
-                  <div className="w-full h-full relative">
-                    <img 
-                      src="/images/hero-portrait.jpg" 
-                      alt="Mohd Farhan Akhtar"
-                      className="absolute inset-0 w-full h-full object-cover mix-blend-multiply grayscale-[15%] contrast-[1.05]"
-                      style={{ objectPosition: "center 20%" }}
-                    />
-                  </div>
+                  <img 
+                    src="/images/hero-portrait.jpg" 
+                    alt="Mohd Farhan Akhtar"
+                    className="absolute inset-0 w-full h-full object-cover mix-blend-multiply grayscale-[15%] contrast-[1.05]"
+                    style={{ objectPosition: "center 20%" }}
+                  />
                 </motion.div>
                 
                 {/* Caption / Metadata */}
